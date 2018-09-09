@@ -1,5 +1,9 @@
-# The code for _toolBars.json_ in profile:
-## 1. Open in another browser:
+The code of buttons and toolbars should be put to _toolBars.json_ in a profile.
+
+### [1. Open in another browser:](#open-in-another-browser)
+Notes: 
+* urlPlaceholder can be: {clipboard}, {frameUrl}, {imageUrl}, {linkUrl}, {pageUrl}, {selection}
+
 ```
 	...
 	},
@@ -12,7 +16,6 @@
 					"text": "Open in Firefox"
 				},
 				"parameters": {
-					"//": "urlPlaceholder can be: {clipboard}, {frameUrl}, {imageUrl}, {linkUrl}, {pageUrl}, {selection}",
 					"application": "firefox",
 					"urlPlaceholder": "{pageUrl}"
 				}
