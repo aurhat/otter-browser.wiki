@@ -1,7 +1,7 @@
 ### [Introduction](#introduction)
 1. The code of the buttons should be put to _toolBars.json_ in a profile.
 ***
-### [Open in another browser button](#open-in-another-browser-button)
+### [Open in another browser](#open-in-another-browser)
 1. Notes:
    * below is the code of custom "Main bar" toolbar with the buttons:
      * "Open in Firefox/Opera/Vivaldi/Chromium/Chrome" buttons with the icon of these browsers, in Base64 format;
@@ -92,7 +92,7 @@
 	...
 ```
 ***
-### [Show images button](#show-images-button)
+### [Show images](#show-images)
 1. Notes:
    * the code of "Show images" button uses "Permissions/EnableImages" option from advanced configuration (about:config);
    * the button has assigned "badge-local" icon from the theme.
