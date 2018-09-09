@@ -1,4 +1,4 @@
-The code of buttons and toolbars should be put to _toolBars.json_ in a profile.
+The code of buttons should be put to _toolBars.json_ in a profile.
 
 ### [1. Open in another browser:](#open-in-another-browser)
 Notes: 
