@@ -1,6 +1,9 @@
-The code of buttons should be put to _toolBars.json_ in a profile.
+### [Introduction](#anchors-in-markdown):
+1. The code of buttons should be put to _toolBars.json_ in a profile.
 
-### [1. Open in another browser button:](#open-in-another-browser-button)
+***
+
+### 1. [Open in another browser button](#anchors-in-markdown):
 1. Notes:
    * below is the code of custom "Main bar" toolbar with the buttons:
      * "Open in Firefox/Opera/Vivaldi/Chromium/Chrome" buttons with the icon of these browsers, in Base64 format;
