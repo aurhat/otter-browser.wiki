@@ -1,9 +1,12 @@
 The code of buttons should be put to _toolBars.json_ in a profile.
 
-### [1. Open in another browser:](#open-in-another-browser)
-Notes: 
-* urlPlaceholder can be: {clipboard}, {frameUrl}, {imageUrl}, {linkUrl}, {pageUrl}, {selection}
-
+### [1. Open in another browser button:](#open-in-another-browser-button)
+1. Notes:
+   * below is the code of custom "Main bar" toolbar with the buttons:
+     * "Open in Firefox/Opera/Vivaldi/Chromium/Chrome" buttons with the icon of these browsers, in Base64 format;
+     * "Open with" menu button with a list of applications from a system, which are registered to open "text/html" mime type. The menu button has assigned "text-html" icon from the theme.
+   * "urlPlaceholder" can be: _{clipboard}_, _{frameUrl}_, _{imageUrl}_, _{linkUrl}_, _{pageUrl}_, _{selection}_
+1. The code:
 ```
 	...
 	},
@@ -69,7 +72,6 @@ Notes:
 				"options": {
 					"icon": "text-html",
 					"mimeType": "text/html",
-                    "text": "Open in ..."
 				},
 				"parameters": {
 					"urlPlaceholder": "{pageUrl}"
@@ -86,5 +88,24 @@ Notes:
 		"title": "Main bar"
 	},
 	{
-...
+	...
+```
+### [2. Show images button:](#show-images-button)
+1. Notes:
+   * the code of "Show images" button uses "Permissions/EnableImages" option from advanced configuration (about:config);
+   * the button has assigned "badge-local" icon from the theme.
+1. The code:
+```
+			...
+			},
+			{
+				"identifier": "OptionMenu",
+				"options": {
+					"icon": "badge-local",
+					"option": "Permissions/EnableImages",
+					"text": "Show images"
+				}
+			},
+			{
+			...
 ```
