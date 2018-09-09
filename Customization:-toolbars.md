@@ -1,5 +1,6 @@
-# Main bar, in toolBars.json in profile:
-```javascript
+# The code for _toolBars.json_ in profile:
+## 1. Open in another browser:
+```
 	...
 	},
 	{
