@@ -105,7 +105,6 @@
 				"options": {
 					"icon": "badge-local",
 					"option": "Permissions/EnableImages",
-					"text": "Show images"
 				}
 			},
 			{
