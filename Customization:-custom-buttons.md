@@ -110,3 +110,21 @@
 			{
 			...
 ```
+***
+### [Enable JavaScript/Plugins](#enable-javascript-plugins)
+1. Notes:
+   * the code of "Enable Javascript" button uses "EnableJavaScriptAction" action, and "Plugins" button uses "Permissions/EnablePlugins" option from advanced configuration (about:config).
+1. The code:
+```
+			...
+			},
+			"EnableJavaScriptAction",
+			{
+				"identifier": "OptionMenu",
+				"options": {
+					"option": "Permissions/EnablePlugins"
+				}
+			},
+			{
+			...
+```
