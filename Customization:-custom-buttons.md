@@ -92,31 +92,21 @@
 	...
 ```
 ***
-### [Show images](#show-images)
+### [Quick preferences](#quick-preferences)
 1. Notes:
-   * the code of "Show images" button uses "Permissions/EnableImages" option from advanced configuration (about:config);
-   * the button has assigned "badge-local" icon from the theme.
+   * the buttons: "Quick preferences", "Show images", "Enable JavaScript", "Plugins"
+   * "Show images" and "Plugins" use option from advanced configuration (about:config)
+   * "Show images" button has assigned "badge-local" icon from the theme.
 1. The code:
 ```
-			...
-			},
+			...,
+			"QuickPreferencesAction",
 			{
 				"identifier": "OptionMenu",
 				"options": {
 					"icon": "badge-local",
 					"option": "Permissions/EnableImages",
 				}
-			},
-			{
-			...
-```
-***
-### [Enable JavaScript/ Plugins](#enable-javascript-plugins)
-1. Notes:
-   * the code of "Enable Javascript" button uses "EnableJavaScriptAction" action, and "Plugins" button uses "Permissions/EnablePlugins" option from advanced configuration (about:config).
-1. The code:
-```
-			...
 			},
 			"EnableJavaScriptAction",
 			{
@@ -125,6 +115,31 @@
 					"option": "Permissions/EnablePlugins"
 				}
 			},
+			...
+```
+***
+### [Custom menu buttons](#custom-menu-buttons)
+1. Notes:
+   * the buttons: "Quick preferences", "Show images", "Enable JavaScript", "Plugins"
+   * "Show images" and "Plugins" use option from advanced configuration (about:config)
+   * "Show images" button has assigned "badge-local" icon from the theme.
+1. The code:
+```
+			...,
+			"QuickPreferencesAction",
 			{
+				"identifier": "OptionMenu",
+				"options": {
+					"icon": "badge-local",
+					"option": "Permissions/EnableImages",
+				}
+			},
+			"EnableJavaScriptAction",
+			{
+				"identifier": "OptionMenu",
+				"options": {
+					"option": "Permissions/EnablePlugins"
+				}
+			},
 			...
 ```
