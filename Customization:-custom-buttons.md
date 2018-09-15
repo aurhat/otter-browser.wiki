@@ -118,28 +118,48 @@
 			...
 ```
 ***
-### [Custom menu buttons](#custom-menu-buttons)
+### [Button with custom menu](#button-with-custom-menu)
 1. Notes:
-   * the buttons: "Quick preferences", "Show images", "Enable JavaScript", "Plugins"
-   * "Show images" and "Plugins" use option from advanced configuration (about:config)
-   * "Show images" button has assigned "badge-local" icon from the theme.
+   * button with custom menu has title "Menu button" and "badge-remote" icon from the theme;
+   * content of the menu: New Tab, New Private Tab, separator, New Window, New Private Window (with "qt" icon from the theme), separator (""), EnableJavaScript (checkbox), 
 1. The code:
 ```
 			...,
-			"QuickPreferencesAction",
 			{
-				"identifier": "OptionMenu",
+				"actions": [
+					"NewTabAction",
+					"NewTabPrivateAction",
+					"separator",
+					"NewWindowAction",
+					{
+						"identifier": "NewWindowPrivateAction",
+						"options": {
+							"icon": "qt"
+						}
+					},
+					"",
+					"EnableJavaScriptAction",
+					{
+						"actions": [
+							"NewTabAction",
+							"NewTabPrivateAction"
+						],
+						"identifier": "CustomMenu",
+						"options": {
+						"text": "Some submenu"
+						}
+					},
+					{
+						"identifier": "OptionMenu",
+						"options": {
+							"option": "Permissions/EnableImages"
+						}
+					}
+				],
+				"identifier": "CustomMenu",
 				"options": {
-					"icon": "badge-local",
-					"option": "Permissions/EnableImages",
+					"text": "Menu button",
+					"icon": "badge-remote"
 				}
-			},
-			"EnableJavaScriptAction",
-			{
-				"identifier": "OptionMenu",
-				"options": {
-					"option": "Permissions/EnablePlugins"
-				}
-			},
-			...
+				...
 ```
