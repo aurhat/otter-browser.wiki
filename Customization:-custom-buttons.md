@@ -1,6 +1,6 @@
 ### [Introduction](#introduction)
 1. The code of the buttons should be put to _toolBars.json_ in a profile.
-2. **The commas are important!** In the group of the same entries a comma should be used at the end of each entry, but **not** after last entry in the group. Otherwise the toolbar will disappear.
+2. **The commas are important!** In the group of the same entries a comma should be placed at the end of each entry, but **not** after last entry in the group. Otherwise the toolbar will disappear.
 ***
 ### [Open in another browser](#open-in-another-browser)
 1. Notes:
