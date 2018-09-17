@@ -1,5 +1,6 @@
 ### [Introduction](#introduction)
 1. The code of the buttons should be put to _toolBars.json_ in a profile.
+2. **The commas are important!** In the group of the same entries a comma should be used at the end of each entry, but **not** after last entry in the group. Otherwise the toolbar will disappear.
 ***
 ### [Open in another browser](#open-in-another-browser)
 1. Notes:
@@ -121,24 +122,20 @@
 ### [Button with custom menu](#button-with-custom-menu)
 1. Notes:
    * button with custom menu has title "Menu button" and "badge-remote" icon from the theme;
-   * content of the menu: New Tab, New Private Tab, separator, New Window, New Private Window (with "qt" icon from the theme), separator (""), EnableJavaScript (checkbox), 
+   * content of the menu: New Tab, New Private Tab, separator, New Window, New Private Window (with "qt" icon from the theme),  EnableJavaScript (checkbox), 
 1. The code:
 ```
 			...,
 			{
 				"actions": [
 					"NewTabAction",
-					"NewTabPrivateAction",
-					"separator",
-					"NewWindowAction",
 					{
-						"identifier": "NewWindowPrivateAction",
+						"identifier": "NewTabPrivateAction",
 						"options": {
 							"icon": "qt"
 						}
 					},
-					"",
-					"EnableJavaScriptAction",
+					"separator",
 					{
 						"actions": [
 							"NewTabAction",
@@ -146,9 +143,10 @@
 						],
 						"identifier": "CustomMenu",
 						"options": {
-						"text": "Some submenu"
+							"text": "Some submenu"
 						}
 					},
+					"EnableJavaScriptAction",
 					{
 						"identifier": "OptionMenu",
 						"options": {
@@ -158,8 +156,9 @@
 				],
 				"identifier": "CustomMenu",
 				"options": {
-					"text": "Menu button",
-					"icon": "badge-remote"
+					"icon": "badge-remote",
+					"text": "Menu button"
 				}
-				...
+			},
+			...
 ```
